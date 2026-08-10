@@ -1,0 +1,54 @@
+.weather-display {
+  text-align: center;
+}
+
+.weather-display h2 {
+  margin: 0 0 6px 0;
+  color: #1e3a5f;
+  font-size: 1.6rem;
+}
+
+.weather-icon {
+  width: 90px;
+  height: 90px;
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2f7bd6;
+  margin: 4px 0;
+}
+
+.description {
+  text-transform: capitalize;
+  color: #5a7699;
+  margin: 0 0 20px 0;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  border-top: 1px solid #e3edf9;
+  padding-top: 20px;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8ba3c2;
+}
+
+.detail-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e3a5f;
+}
